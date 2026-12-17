@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulir</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="card head">
+      <h1 id="title">Memuat…</h1>
+      <p id="desc"></p>
+    </header>
+    <form id="form" class="hidden" novalidate>
+      <div id="questions"></div>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div id="error" class="error hidden" role="alert"></div>
+      <div class="actions">
+        <button type="submit" id="submit">Kirim</button>
+        <div class="progress hidden" id="progress"><div id="bar"></div></div>
+      </div>
+    </form>
+    <section id="done" class="card hidden"><h2 id="doneMsg"></h2></section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

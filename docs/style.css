@@ -1,0 +1,31 @@
+:root { --accent:#673ab7; --bg:#f0ebf8; --line:#dadce0; --err:#d93025; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#202124; }
+.wrap { max-width:680px; margin:0 auto; padding:24px 16px 64px; }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:22px 24px; margin-bottom:14px; }
+.head { border-top:10px solid var(--accent); }
+.head h1 { margin:0 0 6px; font-size:1.8rem; font-weight:500; }
+.head p { margin:0; color:#5f6368; white-space:pre-line; }
+.q.invalid { border-color:var(--err); }
+.q label.lbl, .q .lbl { display:block; font-weight:500; margin-bottom:4px; }
+.req { color:var(--err); margin-left:3px; }
+.hint { color:#5f6368; font-size:.875rem; margin:0 0 10px; }
+.q input[type=text], .q input[type=email], .q input[type=number], .q input[type=date], .q textarea, .q select {
+  width:100%; padding:9px 2px; border:0; border-bottom:1px solid var(--line); font:inherit; background:transparent; outline:none; }
+.q input:focus, .q textarea:focus, .q select:focus { border-bottom:2px solid var(--accent); }
+.q textarea { min-height:90px; resize:vertical; }
+.opt { display:flex; align-items:center; gap:10px; padding:5px 0; cursor:pointer; }
+.opt input { accent-color:var(--accent); width:18px; height:18px; }
+.file-btn { display:inline-block; padding:8px 16px; border:1px solid var(--line); border-radius:6px; color:var(--accent); font-weight:500; cursor:pointer; }
+.file-btn:hover { background:#f6f2fc; }
+.file-btn input { display:none; }
+.files { margin-top:8px; font-size:.9rem; color:#3c4043; }
+.msg { color:var(--err); font-size:.85rem; margin-top:6px; }
+.error { background:#fce8e6; color:var(--err); padding:12px 14px; border-radius:8px; margin:10px 0; }
+.actions { display:flex; align-items:center; gap:16px; margin-top:8px; }
+button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:10px 28px; font:inherit; font-weight:500; cursor:pointer; }
+button:disabled { opacity:.55; cursor:default; }
+.progress { flex:1; height:8px; background:#e8e0f5; border-radius:4px; overflow:hidden; }
+.progress div { height:100%; width:0; background:var(--accent); transition:width .15s; }
+.hidden { display:none !important; }
+.hp { position:absolute; left:-9999px; opacity:0; height:0; }

@@ -1,0 +1,24 @@
+{
+  "id": "pendaftaran",
+  "title": "Formulir Pengumpulan",
+  "description": "Isi data berikut dan unggah berkas jawabanmu. Tidak perlu login.",
+  "successMessage": "Terima kasih! Jawabanmu sudah terkirim.",
+  "questions": [
+    { "id": "nama", "type": "text", "label": "Nama lengkap", "required": true },
+    { "id": "email", "type": "email", "label": "Email", "required": true },
+    { "id": "kelas", "type": "select", "label": "Kelas", "required": true, "options": ["A", "B", "C"] },
+    { "id": "gender", "type": "radio", "label": "Jenis kelamin", "options": ["Laki-laki", "Perempuan"] },
+    { "id": "minat", "type": "checkbox", "label": "Topik yang diminati", "options": ["Data", "Desain", "Riset"] },
+    { "id": "catatan", "type": "textarea", "label": "Catatan tambahan", "description": "Opsional" },
+    {
+      "id": "jawaban",
+      "type": "file",
+      "label": "Unggah jawaban",
+      "description": "PDF atau Word, maksimal 25 MB",
+      "required": true,
+      "accept": ["pdf", "doc", "docx"],
+      "maxMB": 25,
+      "maxFiles": 1
+    }
+  ]
+}

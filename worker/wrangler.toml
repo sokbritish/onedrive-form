@@ -1,0 +1,20 @@
+name = "onedrive-form"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Ganti sesuai milikmu:
+CLIENT_ID = "ISI_APPLICATION_CLIENT_ID_AZURE"
+TENANT = "common"                       # "common" (akun pribadi+kantor), atau Tenant ID kantor/kampusmu
+ALLOWED_ORIGIN = "https://USERNAME.github.io"   # origin saja, tanpa path. Pisahkan koma bila lebih dari satu
+FORM_URL = "https://USERNAME.github.io/NAMA-REPO/form.json"
+ONEDRIVE_FOLDER = "Form Responses"
+MAX_FILE_MB = "25"
+ALLOWED_EXT = "pdf,doc,docx,xls,xlsx,ppt,pptx,txt,zip,jpg,jpeg,png"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "ISI_ID_KV_NAMESPACE"
+
+[triggers]
+crons = ["0 3 * * 1"]   # tiap Senin: menjaga refresh token tetap hidup
