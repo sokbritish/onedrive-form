@@ -6,8 +6,8 @@ compatibility_date = "2025-01-01"
 # Ganti sesuai milikmu:
 CLIENT_ID = "ISI_APPLICATION_CLIENT_ID_AZURE"
 TENANT = "common"                       # "common" (akun pribadi+kantor), atau Tenant ID kantor/kampusmu
-ALLOWED_ORIGIN = "https://USERNAME.github.io"   # origin saja, tanpa path. Pisahkan koma bila lebih dari satu
-FORM_URL = "https://USERNAME.github.io/NAMA-REPO/form.json"
+ALLOWED_ORIGIN = "https://sokbritish.github.io"   # origin saja, tanpa path. Pisahkan koma bila lebih dari satu
+FORM_URL = "https://sokbritish.github.io/onedrive-form/form.json"
 ONEDRIVE_FOLDER = "Form Responses"
 MAX_FILE_MB = "25"
 ALLOWED_EXT = "pdf,doc,docx,xls,xlsx,ppt,pptx,txt,zip,jpg,jpeg,png"
